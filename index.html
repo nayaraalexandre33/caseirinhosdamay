@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Caseirinhos Da May 🧁 – Afeto em Forma de Bolo</title>
+
+  <!-- Bootstrap 5 CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Nunito:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#hero">
+        <div class="logo-circle">🧁</div>
+        <span class="brand-name">Caseirinhos Da May</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span><i class="bi bi-list"></i></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+          <li class="nav-item"><a class="nav-link" href="#menu">Cardápio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#diferenciais">Diferenciais</a></li>
+          <li class="nav-item"><a class="nav-link" href="#depoimentos">Depoimentos</a></li>
+          <li class="nav-item">
+            <a class="nav-link btn-pedido-nav" href="#pedido">Fazer Pedido</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section id="hero" class="hero-section">
+    <!-- Decorative blobs -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <div class="container hero-content text-center">
+      <!-- Logo circular -->
+      <div class="hero-logo-wrap fade-in">
+        <div class="hero-logo">🧁</div>
+        <div class="logo-ring"></div>
+        <div class="logo-ring ring-2"></div>
+      </div>
+
+      <h1 class="hero-title fade-in delay-1">Caseirinhos Da May</h1>
+      <p class="hero-slogan fade-in delay-2">✨ Afeto em forma de bolo ✨</p>
+      <p class="hero-desc fade-in delay-3">
+        Bolos feitos com amor, ingredientes frescos e muito carinho.<br class="d-none d-md-block"/>
+        Do nosso forno diretamente para a sua mesa. 🍰
+      </p>
+
+      <div class="hero-btns fade-in delay-4">
+        <a href="#pedido" class="btn btn-primary-custom btn-lg me-2">
+          <i class="bi bi-whatsapp me-2"></i>Fazer Pedido
+        </a>
+        <a href="#menu" class="btn btn-outline-custom btn-lg">
+          <i class="bi bi-book me-2"></i>Ver Cardápio
+        </a>
+      </div>
+
+      <!-- Stats / badges -->
+      <div class="hero-badges fade-in delay-5">
+        <div class="hero-badge"><i class="bi bi-heart-fill"></i> Feito com amor</div>
+        <div class="hero-badge"><i class="bi bi-star-fill"></i> Alta qualidade</div>
+        <div class="hero-badge"><i class="bi bi-house-heart-fill"></i> Produção caseira</div>
+      </div>
+    </div>
+
+    <div class="hero-wave">
+      <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0,60 C360,120 1080,0 1440,60 L1440,120 L0,120 Z" fill="#fff"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ========== SOBRE ========== -->
+  <section id="sobre" class="section-sobre">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-5 text-center">
+          <div class="sobre-img-wrap">
+            <div class="sobre-emoji">🧑‍🍳</div>
+            <div class="sobre-deco-ring"></div>
+          </div>
+        </div>
+        <div class="col-lg-7">
+          <span class="section-tag">Nossa história</span>
+          <h2 class="section-title">Bolos feitos com <span class="highlight">alma</span></h2>
+          <p class="sobre-text">
+            Aqui na <strong>Caseirinhos Da May</strong>, cada bolo é preparado com ingredientes cuidadosamente selecionados e muito afeto. Não é só uma receita — é uma tradição passada com carinho, do jeito que a gente aprendeu em casa.
+          </p>
+          <p class="sobre-text">
+            Seja para aquele cafezinho da tarde, uma comemoração especial ou um mimo para quem você ama, nossos bolos chegam fresquinhos e gostosos, cheios de sabor e memória afetiva. 💜
+          </p>
+          <div class="sobre-icons">
+            <div class="sobre-icon-item">
+              <span class="icon-circle">🌾</span>
+              <span>Ingredientes naturais</span>
+            </div>
+            <div class="sobre-icon-item">
+              <span class="icon-circle">🏠</span>
+              <span>Produção caseira</span>
+            </div>
+            <div class="sobre-icon-item">
+              <span class="icon-circle">💜</span>
+              <span>Feito com amor</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== MENU ========== -->
+  <section id="menu" class="section-menu">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="section-tag">Nosso cardápio</span>
+        <h2 class="section-title">Escolha o seu <span class="highlight">favorito</span></h2>
+        <p class="section-subtitle">Todos os bolos disponíveis nos tamanhos Médio e Grande</p>
+      </div>
+
+      <!-- Categoria 1 -->
+      <div class="menu-category mb-5">
+        <div class="category-header">
+          <span class="category-emoji">💜</span>
+          <h3 class="category-name">Clássicos da Casa</h3>
+          <div class="category-prices">
+            <span class="price-tag">M: <strong>R$ 13,00</strong></span>
+            <span class="price-tag">G: <strong>R$ 17,00</strong></span>
+          </div>
+        </div>
+        <div class="row g-4 mt-2">
+          <div class="col-6 col-md-4">
+            <div class="bolo-card">
+              <div class="bolo-emoji">🍊</div>
+              <h4>Laranja</h4>
+              <p>Cítrico e irresistível</p>
+            </div>
+          </div>
+          <div class="col-6 col-md-4">
+            <div class="bolo-card">
+              <div class="bolo-emoji">🌽</div>
+              <h4>Fubá</h4>
+              <p>Tradição de vó</p>
+            </div>
+          </div>
+          <div class="col-6 col-md-4">
+            <div class="bolo-card">
+              <div class="bolo-emoji">🥕</div>
+              <h4>Cenoura</h4>
+              <p>Fofinho e saboroso</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Categoria 2 -->
+      <div class="menu-category mb-5">
+        <div class="category-header cat-2">
+          <span class="category-emoji">💜</span>
+          <h3 class="category-name">Toque Especial</h3>
+          <div class="category-prices">
+            <span class="price-tag">M: <strong>R$ 17,00</strong></span>
+            <span class="price-tag">G: <strong>R$ 21,00</strong></span>
+          </div>
+        </div>
+        <div class="row g-4 mt-2">
+          <div class="col-6 col-md-3">
+            <div class="bolo-card card-special">
+              <div class="bolo-emoji">🍌</div>
+              <h4>Banana</h4>
+              <p>Cremoso e reconfortante</p>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="bolo-card card-special">
+              <div class="bolo-emoji">🍫</div>
+              <h4>Mesclado</h4>
+              <p>O melhor dos dois mundos</p>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="bolo-card card-special">
+              <div class="bolo-emoji">🍫</div>
+              <h4>Chocolate</h4>
+              <p>Intenso e irresistível</p>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="bolo-card card-special">
+              <div class="bolo-emoji">🌑</div>
+              <h4>Formigueiro</h4>
+              <p>Crocante e delicioso</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Categoria 3 -->
+      <div class="menu-category">
+        <div class="category-header cat-3">
+          <span class="category-emoji">👑</span>
+          <h3 class="category-name">Explosão Supremo</h3>
+          <div class="category-prices">
+            <span class="price-tag">M: <strong>R$ 19,00</strong></span>
+            <span class="price-tag">G: <strong>R$ 23,00</strong></span>
+          </div>
+        </div>
+        <div class="row g-4 mt-2">
+          <div class="col-6 col-md-4">
+            <div class="bolo-card card-supremo">
+              <div class="bolo-emoji">🌽</div>
+              <h4>Milho</h4>
+              <p>Molhadinho e gostoso</p>
+            </div>
+          </div>
+          <div class="col-6 col-md-4">
+            <div class="bolo-card card-supremo">
+              <div class="bolo-emoji">🫘</div>
+              <h4>Pamonha</h4>
+              <p>Um clássico junino</p>
+            </div>
+          </div>
+          <div class="col-6 col-md-4">
+            <div class="bolo-card card-supremo">
+              <div class="bolo-emoji">🌹</div>
+              <h4>Fubá c/ Goiabada</h4>
+              <p>Combinação perfeita</p>
+            </div>
+          </div>
+          <div class="col-6 col-md-4">
+            <div class="bolo-card card-supremo">
+              <div class="bolo-emoji">🥥</div>
+              <h4>Coco c/ Cobertura</h4>
+              <p>Tropical e especial</p>
+            </div>
+          </div>
+          <div class="col-6 col-md-4">
+            <div class="bolo-card card-supremo">
+              <div class="bolo-emoji">🥕🍫</div>
+              <h4>Cenoura c/ Choc.</h4>
+              <p>O queridinho da May</p>
+            </div>
+          </div>
+          <div class="col-6 col-md-4">
+            <div class="bolo-card card-supremo">
+              <div class="bolo-emoji">🍫✨</div>
+              <h4>Choc. c/ Cobertura</h4>
+              <p>Puro prazer</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mt-5">
+        <a href="#pedido" class="btn btn-primary-custom btn-lg">
+          <i class="bi bi-whatsapp me-2"></i>Quero Fazer meu Pedido!
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== DIFERENCIAIS ========== -->
+  <section id="diferenciais" class="section-diferenciais">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="section-tag">Por que escolher a May?</span>
+        <h2 class="section-title">Nossos <span class="highlight">diferenciais</span></h2>
+      </div>
+      <div class="row g-4 justify-content-center">
+        <div class="col-6 col-md-3">
+          <div class="diferencial-card">
+            <div class="dif-icon">🏠</div>
+            <h4>Produção Caseira</h4>
+            <p>Tudo feito em casa, no capricho de sempre</p>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="diferencial-card">
+            <div class="dif-icon">🌾</div>
+            <h4>Ingredientes Selecionados</h4>
+            <p>Só o de melhor qualidade entra na nossa receita</p>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="diferencial-card">
+            <div class="dif-icon">💜</div>
+            <h4>Feito com Amor</h4>
+            <p>Cada bolo carrega afeto e dedicação</p>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="diferencial-card">
+            <div class="dif-icon">⚡</div>
+            <h4>Entrega Rápida</h4>
+            <p>Seu bolo fresquinho chegando com praticidade</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FORMULÁRIO DE PEDIDO ========== -->
+  <section id="pedido" class="section-pedido">
+    <!-- Decorative elements -->
+    <div class="pedido-blob pedido-blob-1"></div>
+    <div class="pedido-blob pedido-blob-2"></div>
+
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-7">
+          <div class="pedido-card">
+            <div class="text-center mb-4">
+              <span class="section-tag">Encomende já!</span>
+              <h2 class="section-title">Fazer <span class="highlight">Pedido</span></h2>
+              <p class="section-subtitle">Preencha o formulário e você será redirecionado ao nosso WhatsApp 🟢</p>
+            </div>
+
+            <div id="orderForm">
+              <!-- Nome -->
+              <div class="form-group-custom mb-3">
+                <label class="form-label-custom" for="nome">
+                  <i class="bi bi-person-heart me-1"></i> Seu nome
+                </label>
+                <input type="text" id="nome" class="form-control form-control-custom" placeholder="Como você se chama?" required />
+              </div>
+
+              <!-- Telefone -->
+              <div class="form-group-custom mb-3">
+                <label class="form-label-custom" for="telefone">
+                  <i class="bi bi-telephone-heart me-1"></i> Telefone
+                </label>
+                <input type="tel" id="telefone" class="form-control form-control-custom" placeholder="(xx) xxxxx-xxxx" required />
+              </div>
+
+              <!-- Sabor -->
+              <div class="form-group-custom mb-3">
+                <label class="form-label-custom" for="sabor">
+                  <i class="bi bi-cake me-1"></i> Sabor do bolo
+                </label>
+                <select id="sabor" class="form-control form-control-custom" required>
+                  <option value="">Escolha o sabor...</option>
+                  <optgroup label="💜 Clássicos da Casa">
+                    <option value="Laranja">Laranja – M: R$13 / G: R$17</option>
+                    <option value="Fubá">Fubá – M: R$13 / G: R$17</option>
+                    <option value="Cenoura">Cenoura – M: R$13 / G: R$17</option>
+                  </optgroup>
+                  <optgroup label="💜 Toque Especial">
+                    <option value="Banana">Banana – M: R$17 / G: R$21</option>
+                    <option value="Mesclado">Mesclado – M: R$17 / G: R$21</option>
+                    <option value="Chocolate">Chocolate – M: R$17 / G: R$21</option>
+                    <option value="Formigueiro">Formigueiro – M: R$17 / G: R$21</option>
+                  </optgroup>
+                  <optgroup label="👑 Explosão Supremo">
+                    <option value="Milho">Milho – M: R$19 / G: R$23</option>
+                    <option value="Pamonha">Pamonha – M: R$19 / G: R$23</option>
+                    <option value="Fubá com Goiabada">Fubá com Goiabada – M: R$19 / G: R$23</option>
+                    <option value="Coco com Cobertura">Coco com Cobertura – M: R$19 / G: R$23</option>
+                    <option value="Cenoura com Chocolate">Cenoura com Chocolate – M: R$19 / G: R$23</option>
+                    <option value="Chocolate com Cobertura">Chocolate com Cobertura – M: R$19 / G: R$23</option>
+                  </optgroup>
+                </select>
+              </div>
+
+              <!-- Tamanho -->
+              <div class="form-group-custom mb-3">
+                <label class="form-label-custom">
+                  <i class="bi bi-rulers me-1"></i> Tamanho
+                </label>
+                <div class="tamanho-btns">
+                  <input type="radio" id="tamM" name="tamanho" value="Médio (M)" />
+                  <label for="tamM" class="tamanho-label">
+                    <span class="tam-emoji">🧁</span>
+                    <span class="tam-letra">M</span>
+                    <span class="tam-desc">Médio</span>
+                  </label>
+                  <input type="radio" id="tamG" name="tamanho" value="Grande (G)" />
+                  <label for="tamG" class="tamanho-label">
+                    <span class="tam-emoji">🎂</span>
+                    <span class="tam-letra">G</span>
+                    <span class="tam-desc">Grande</span>
+                  </label>
+                </div>
+              </div>
+
+              <!-- Data -->
+              <div class="form-group-custom mb-3">
+                <label class="form-label-custom" for="data">
+                  <i class="bi bi-calendar-heart me-1"></i> Data de entrega
+                </label>
+                <input type="date" id="data" class="form-control form-control-custom" required />
+              </div>
+
+              <!-- Observações -->
+              <div class="form-group-custom mb-4">
+                <label class="form-label-custom" for="obs">
+                  <i class="bi bi-chat-heart me-1"></i> Observações
+                </label>
+                <textarea id="obs" class="form-control form-control-custom" rows="3" placeholder="Algum recado especial? Endereço de entrega, mensagem no bolo..."></textarea>
+              </div>
+
+              <!-- Erro -->
+              <div id="formError" class="form-error" style="display:none;">
+                <i class="bi bi-exclamation-circle me-1"></i>
+                <span id="errorMsg">Por favor, preencha todos os campos obrigatórios.</span>
+              </div>
+
+              <!-- Botão enviar -->
+              <button onclick="enviarPedido()" class="btn btn-whatsapp w-100 btn-lg">
+                <i class="bi bi-whatsapp me-2"></i> Enviar Pedido pelo WhatsApp
+              </button>
+
+              <p class="form-hint text-center mt-3">
+                <i class="bi bi-lock-fill me-1"></i>
+                Você será redirecionado para o WhatsApp com o pedido já formatado 💜
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== DEPOIMENTOS ========== -->
+  <section id="depoimentos" class="section-depoimentos">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="section-tag">O que dizem as clientes</span>
+        <h2 class="section-title">Com <span class="highlight">amor</span> de quem prova</h2>
+      </div>
+      <div class="row g-4 justify-content-center">
+        <div class="col-md-4">
+          <div class="depo-card">
+            <div class="depo-stars">⭐⭐⭐⭐⭐</div>
+            <p class="depo-text">"O bolo de cenoura com chocolate é simplesmente perfeito! Encomendo toda semana pro cafezinho. Nunca decepcionou!"</p>
+            <div class="depo-author">
+              <div class="depo-avatar">👩🏽</div>
+              <div>
+                <strong>Ana Paula</strong>
+                <span>@anapfigueiredo</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="depo-card depo-featured">
+            <div class="depo-stars">⭐⭐⭐⭐⭐</div>
+            <p class="depo-text">"Pedi o Coco com Cobertura para o aniversário da minha mãe e ela AMOU! Chegou fresquinho e muito bem embalado. Indico demais!"</p>
+            <div class="depo-author">
+              <div class="depo-avatar">👩🏻</div>
+              <div>
+                <strong>Carla Mendes</strong>
+                <span>@carlinha.mendes</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="depo-card">
+            <div class="depo-stars">⭐⭐⭐⭐⭐</div>
+            <p class="depo-text">"Melhor bolo de fubá que já comi na vida! Parece aquele da vó que a gente sente saudade. Bom demais, May! 💜"</p>
+            <div class="depo-author">
+              <div class="depo-avatar">👩🏾</div>
+              <div>
+                <strong>Juliana Rocha</strong>
+                <span>@ju.rocha_oficial</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== RODAPÉ ========== -->
+  <footer class="site-footer">
+    <div class="footer-wave">
+      <svg viewBox="0 0 1440 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="#2d1b4e"/>
+      </svg>
+    </div>
+    <div class="footer-body">
+      <div class="container">
+        <div class="row align-items-center gy-4">
+          <div class="col-md-4 text-center text-md-start">
+            <div class="footer-brand">
+              <span class="footer-logo">🧁</span>
+              <div>
+                <strong>Caseirinhos Da May</strong>
+                <p>Afeto em forma de bolo</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 text-center">
+            <p class="footer-label">Nos siga</p>
+            <a href="https://instagram.com/caseirinhos.damay3" target="_blank" class="footer-social">
+              <i class="bi bi-instagram"></i> @caseirinhos.damay3
+            </a>
+            <br/>
+            <a href="https://wa.me/5583991256508" target="_blank" class="footer-social mt-2">
+              <i class="bi bi-whatsapp"></i> (83) 99125-6508
+            </a>
+          </div>
+          <div class="col-md-4 text-center text-md-end">
+            <p class="footer-label">Formas de pagamento</p>
+            <div class="payment-badges">
+              <span class="payment-badge"><i class="bi bi-qr-code me-1"></i>Pix</span>
+              <span class="payment-badge"><i class="bi bi-cash-coin me-1"></i>Dinheiro</span>
+            </div>
+          </div>
+        </div>
+        <hr class="footer-hr" />
+        <p class="footer-copy text-center">
+          © 2024 Caseirinhos Da May · Feito com 💜 para adoçar sua vida
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom JS -->
+  <script src="script.js"></script>
+</body>
+</html>
